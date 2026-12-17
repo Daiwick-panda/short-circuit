@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Short Circuit — Offline Unit &amp; Base Converter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Short Circuit</h1>
+    <p class="subtitle">Offline-first unit &amp; number base converter.</p>
+
+    <label for="mode">Conversion Mode</label>
+    <select id="mode">
+      <option value="data">Data Size (KB, MB, GB, GiB)</option>
+      <option value="time">Time (sec, min, hr, days)</option>
+      <option value="temp">Temperature (C, F, K)</option>
+      <option value="base">Number Base (2, 8, 10, 16)</option>
+    </select>
+
+    <div class="grid">
+      <div>
+        <label for="inputValue">Input</label>
+        <input id="inputValue" type="text" value="255" />
+      </div>
+      <div>
+        <label for="fromUnit">From</label>
+        <select id="fromUnit"></select>
+      </div>
+      <div>
+        <label for="toUnit">To</label>
+        <select id="toUnit"></select>
+      </div>
+    </div>
+
+    <div class="result-box">
+      <span class="result-label">Result</span>
+      <div id="outputValue" class="result-value">—</div>
+    </div>
+  </main>
+
+  <script src="converter.js"></script>
+</body>
+</html>
